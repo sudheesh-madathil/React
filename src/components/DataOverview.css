@@ -1,0 +1,165 @@
+.overview-section {
+  background-color: #000;
+  color: #fff;
+  padding: 2rem 3rem;
+  text-align: left;
+  /* Use a max-width to center the content like in the image */
+  max-width: 100%;
+  margin: 0 auto; 
+   background-image: url("/Rectangle2387.png");
+}
+
+/* --- Tabs Styling --- */
+.overview-tabs ul {
+  display: flex;
+  gap: 2rem;
+  list-style: none;
+  padding: 0;
+  border-bottom: 2px solid #333;
+  margin-bottom: 3rem; /* Increased margin for separation */
+  margin-top: 0;
+}
+
+.overview-tabs li {
+  color: #ccc;
+  cursor: pointer;
+  padding-bottom: 0.5rem;
+  font-weight: 500;
+}
+
+.overview-tabs .active {
+  color: #00aaff;
+  border-bottom: 3px solid #00aaff;
+}
+
+/* --- General Description --- */
+.overview-description {
+  font-size: 1.1rem; /* Slightly larger font */
+  line-height: 1.7;
+  margin-bottom: 3rem;
+  max-width: 900px;
+}
+
+/* --- 3-Column Features --- */
+.overview-columns {
+  display: grid;
+  /* Adjust minmax to give slightly more space and ensure responsiveness */
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); 
+  gap: 2rem;
+  margin-bottom: 4rem;
+}
+
+.overview-columns h3 {
+  color: #fff;
+  font-size: 1.2rem;
+  margin-bottom: 0.75rem;
+}
+
+.overview-columns p {
+  color: #ccc;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+/* --- Ransomware Defense Section (TWO COLUMNS) --- */
+.ransomware-section {
+  display: grid;
+  /* Set up the two columns: 1.5 parts for text, 2 parts for the image */
+  grid-template-columns: 1.5fr 2fr; 
+  gap: 4rem;
+  align-items: center; /* Vertically center content */
+  padding-top: 2rem;
+}
+
+.ransomware-left h2 {
+  font-size: 2rem;
+  margin-top: 0;
+  margin-bottom: 1rem;
+}
+
+.ransomware-left p {
+  margin-bottom: 1rem;
+  font-size: 1.05rem;
+  line-height: 1.6;
+}
+
+.ransomware-left ul {
+  /* Remove default bullet points for the custom look */
+  list-style-type: none;
+  padding: 0;
+  margin-top: 1.5rem;
+}
+
+.ransomware-left ul li {
+  /* Custom bullet point styling */
+  position: relative;
+  padding-left: 20px;
+  margin-bottom: 10px;
+  line-height: 1.5;
+  color: #fff;
+  font-weight: 500;
+}
+
+.ransomware-left ul li::before {
+  content: "•"; /* Use a solid dot or a checkmark emoji (e.g., "\2713") */
+  color: #ffffff; /* Blue accent color */
+  font-size: 1.5rem;
+  line-height: 1;
+  position: absolute;
+  left: 0;
+  top: 1px;
+}
+
+/* --- Image Styling --- */
+.overview-image {
+  text-align: right; /* Align image to the right side of its column */
+  margin-top: 2rem;
+}
+
+.overview-image img {
+ width: 552;
+height: 336;
+top: 1336px;
+left: 817px;
+
+opacity: 1;
+
+}
+
+.caption {
+  font-style: italic;
+  font-size: 0.85rem;
+  color: #aaa;
+  margin-top: 1rem;
+  text-align: center;
+}
+
+/* --- Responsive Adjustments --- */
+@media (max-width: 992px) {
+  .ransomware-section {
+    /* Stack columns vertically on tablets/small desktops */
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+  .ransomware-left {
+    order: 2; /* Put text below the image on small screens */
+  }
+  .ransomware-right {
+    order: 1; /* Put the image above the text on small screens */
+  }
+  .overview-image {
+    text-align: center;
+  }
+}
+
+@media (max-width: 768px) {
+  .overview-section {
+    padding: 1rem 1.5rem;
+  }
+  .overview-description {
+    font-size: 1rem;
+  }
+  .overview-columns {
+    grid-template-columns: 1fr; /* Stack 3-column features on smaller screens */
+  }
+}

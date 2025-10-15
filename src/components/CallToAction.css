@@ -1,0 +1,125 @@
+.call-to-action-section {
+  background-color: #0a0a0a; /* Very dark background for CTA section */
+  padding: 60px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.cta-inner-container {
+  /* This container enforces the content width and centers it */
+  max-width: 1400px;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+}
+
+.cta-content {
+  flex: 2;
+  /* Adjusted width for text section */
+  max-width: 600px; 
+}
+
+.cta-content h2 {
+  font-size: 2.2em;
+  margin-bottom: 15px;
+  color: #cccccc;
+}
+
+.cta-content p {
+  font-size: 1.1em;
+  color: #cccccc;
+  margin-bottom: 30px;
+}
+
+.subscribe-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.subscribe-form label {
+  display: block;
+  font-size: 0.9em;
+  color: #cccccc;
+}
+
+.input-group {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.subscribe-form input[type="email"] {
+  flex-grow: 1; 
+  padding: 12px 15px;
+  border: 1px solid #333;
+  border-radius: 5px;
+  background-color: #1a1a1a;
+  color: white;
+  min-width: 250px; 
+}
+
+.subscribe-button {
+  background: linear-gradient(96.86deg, #6DDCFF 0%, #7F60F9 100%);
+
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1em;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+  white-space: nowrap; /* Prevent button text from wrapping */
+}
+
+.subscribe-button:hover {
+  background-color: #0056b3;
+}
+
+.cta-image {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end; 
+  /* Visual placement adjustment */
+  margin-top: -50px; 
+}
+
+.cta-image img {
+  max-width: 200px; 
+  height: auto;
+}
+
+/* Responsive adjustments */
+@media (max-width: 992px) {
+    .cta-inner-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .cta-content {
+        max-width: 100%;
+        order: 2; /* Put content below image on small screens */
+    }
+
+    .cta-image {
+        margin-top: 0;
+        order: 1; /* Put image above content on small screens */
+        margin-bottom: 20px;
+    }
+
+    .input-group {
+        flex-direction: column;
+        gap: 15px;
+    }
+    
+    .subscribe-form input[type="email"],
+    .subscribe-button {
+        width: 100%;
+        max-width: 400px;
+    }
+}

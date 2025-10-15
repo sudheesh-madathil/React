@@ -1,0 +1,122 @@
+.hero-banner-section {
+  /* BACKGROUND: Radial gradient matching cta.jpg */
+  background: radial-gradient(
+    circle at center,
+    #6ddcff 0%,     /* Lighter blue center */
+   
+    #2c3e50 100%    /* Darker blue edges */
+  );
+  
+  /* Fallback color */
+  background-color: #6DDCFFE5; 
+
+  color: white;
+  text-align: center; /* Ensures the H1s, P, and Button are centered */
+  
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  
+  /* Full width of the viewport */
+  width: 100%; 
+  /* Set minimum height close to the Figma requirement (578px) */
+ 
+  
+  /* Apply padding based on Figma (40px vertical, 76px horizontal) */
+  padding: 40px 76px; 
+  width: 1440;
+height: 578;
+
+opacity: 1;
+padding-top: 40px;
+padding-right: 76px;
+padding-bottom: 40px;
+padding-left: 76px;
+
+}
+
+.hero-content {
+  /* Set max-width for the inner content container (1288px) */
+  max-width: 100%; 
+
+  /* text-align: center is inherited from parent, but explicitly setting it again 
+     ensures all inline children are centered. */
+  text-align: center;
+}
+
+.hero-content h1 {
+  font-size: 4.5em;
+  font-weight: 700;
+  margin: 0;
+  line-height: 1.1;
+  text-shadow: none; 
+}
+
+.hero-content h1:first-of-type {
+  margin-bottom: 8px; 
+}
+
+.hero-content p {
+  font-size: 1.1em;
+  margin-top: 30px;
+  /* Increased margin below paragraph to create space for the centered button */
+  margin-bottom: 50px; 
+  line-height: 1.5;
+  color: #e0e6f0; 
+}
+
+.contact-button {
+  background-color: white;
+  border: none;
+  border-radius: 50%;
+  width: 65px; 
+  height: 65px;
+  
+  /* Button must be inline-flex/block to be centered by parent's text-align: center */
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  
+  cursor: pointer;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3); 
+  transition: all 0.2s ease;
+  
+  /* Separate button from paragraph */
+  margin-top: 20px; 
+}
+
+.contact-button:hover {
+  transform: scale(1.1);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+}
+
+.arrow-icon {
+  font-size: 2em; 
+  color: #4a69bd; 
+}
+
+/* Responsive adjustments */
+@media (max-width: 1440px) {
+  /* No change needed, padding is already set */
+}
+
+@media (max-width: 992px) {
+  .hero-content h1 {
+    font-size: 3.5em;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero-banner-section {
+     /* Adjust for smaller screens */
+    padding: 120px 15px; 
+    min-height: 400px;
+  }
+  .hero-content h1 {
+    font-size: 2.5em;
+  }
+  .contact-button {
+    width: 55px;
+    height: 55px;
+  }
+}

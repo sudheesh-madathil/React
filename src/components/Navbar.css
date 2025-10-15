@@ -1,0 +1,62 @@
+.navbar {
+  background-color: #000;
+  color: #fff;
+  padding: 0.5rem 1rem;
+  border-top: 1px solid #1a1a1a;
+  border-bottom: 1px solid #1a1a1a;
+}
+
+/* Navbar container layout */
+.nav-container {
+  display: flex;
+  align-items: center;
+  justify-content: center; /* Centers nav-links */
+  position: relative; /* Needed for absolute positioning of lang-switch */
+  height: 60px;
+  margin: 20px 20px;
+}
+
+/* Centered nav links */
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 2rem;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links li {
+  cursor: pointer;
+  font-weight: 500;
+  color: #baff00;
+  font-size: 0.95rem;
+  transition: color 0.3s;
+}
+
+.nav-links li:hover {
+  color: #fff;
+}
+
+/* 🌐 Left corner language switch */
+.lang-switch {
+  position: absolute;
+  right: 1rem; /* Stick to the left edge */
+  color: #baff00;
+  cursor: pointer;
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+.breadcrumb {
+  max-width: 1400px;
+  margin: 0.5rem auto 10px auto;
+  padding: 0 1rem;
+  color: #ccc;
+  font-size: 14px;
+  text-align: left; 
+}
+
+.breadcrumb span {
+  color: #fff;
+  font-weight: bold;
+}

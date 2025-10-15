@@ -1,0 +1,142 @@
+/* Ensure the section takes full viewport width */
+.details-section {
+  background-color: #000;
+  color: #fff;
+  padding: 3rem 3rem 5rem;
+  text-align: left;
+  /* Use a max-width to center the content like in the image, or keep it wide */
+  max-width: 100%; /* Example max width, adjust for full width as desired */
+  margin: 0 auto;
+}
+
+
+.details-row {
+  
+  display: flex;
+  flex-wrap: wrap;
+  gap: 3rem;
+  align-items: center;
+  margin-bottom: 5rem; /* Increased margin for better separation */
+}
+
+/* Reverses the order for the second row (Text then Image) */
+.details-row.reverse {
+  flex-direction: row-reverse;
+}
+
+/* --- Text Column Styling --- */
+.details-text {
+  flex: 1;
+  min-width: 300px;
+
+
+}
+
+
+.details-text h2 {
+  margin-bottom: 1rem;
+  font-size: 1.5rem; /* Slightly larger title */
+  color: #fff;
+}
+
+.details-text p {
+  color: #ccc;
+  line-height: 1.6;
+  margin-bottom: 1rem;
+}
+
+.details-text ul {
+  /* Use 'none' and custom bullets for better control */
+  list-style: none; 
+  padding: 0;
+  margin-left: 0;
+  color: #fff;
+}
+
+.details-text ul li {
+  position: relative;
+  padding-left: 20px;
+  margin-bottom: 10px;
+}
+
+/* Custom bullet styling (subtle dot) */
+.details-text ul li::before {
+  content: "•";
+  color: #ffffff; /* Blue accent for list items */
+  font-size: 1.5rem;
+  line-height: 1;
+  position: absolute;
+  left: 0;
+  top: 1px;
+}
+
+/* --- Image/Graphic Column Styling --- */
+.details-image {
+  flex: 1;
+  min-width: 300px; /* Ensure image column has minimum width */
+  text-align: center;
+  
+}
+
+
+
+
+.details-image img {
+ width: 552;
+height: 336;
+top: 1336px;
+left: 817px;
+
+opacity: 1;
+
+  
+}
+
+.caption {
+  color: #aaa;
+  font-style: italic;
+  font-size: 0.9rem;
+  margin-top: 0.75rem;
+  max-width: 80%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Specific styling for the 24h support graphic (Row 3) */
+.details-image.support-graphic {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.details-image.support-graphic .clock-image {
+  /* Set a specific size for the clock graphic */
+  width: 250px; 
+  /* Remove border/shadow for the clock graphic as it has its own style */
+  border: none;
+  box-shadow: none;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 992px) {
+  .details-row {
+    /* Stack columns vertically on smaller screens */
+    flex-direction: column;
+    gap: 2rem;
+  }
+
+  .details-row.reverse {
+    /* Maintain the correct visual order when stacking */
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 768px) {
+  .details-section {
+    padding: 2rem 1rem 3rem;
+  }
+  .details-text h2 {
+    font-size: 1.3rem;
+  }
+}
